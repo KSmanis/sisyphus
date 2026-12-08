@@ -236,7 +236,6 @@ PGB-ASSET-ID-850148771-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-libs__pam-1.7.2_
 PGB-ASSET-ID-850162392-PATH: binrepo/0/x86_64-pc-linux-gnu__net-libs__libpsl-0.23.3__4__f558bf53a00aff0f54b681a4df4d6affb89e1bd8156c279dd5783e09536a6b39.gpkg.tar
 PGB-ASSET-ID-850162966-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__systemd-utils-260.1-r1__12__71e5efd48bdacad7d4822442c6fcade7d4ecaa2d9dab899f6126ded0dc433737.gpkg.tar
 PGB-ASSET-ID-850164924-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__openrc-0.64.4__3__a52c03862dc2cc77ac8f3e38d15a33cbc7670b1b74a69c058f9e9c879a854fbe.gpkg.tar
-PGB-CLEANUP: [{"asset_id":524646205,"release_id":374304579,"tag":"binrepo/0"},{"asset_id":542256415,"release_id":374304579,"tag":"binrepo/0"},{"asset_id":639696176,"release_id":374304579,"tag":"binrepo/0"},{"asset_id":715996076,"release_id":374304579,"tag":"binrepo/0"},{"asset_id":733827258,"release_id":374304579,"tag":"binrepo/0"}]
 PROFILE: default/linux/amd64/23.0
 REPO_REVISIONS: {"gentoo": "ba017b9c10c77c944e327bfe6b9d6ce93cf52fbc"}
 TIMESTAMP: 1796729618
