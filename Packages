@@ -236,7 +236,6 @@ PGB-ASSET-ID-850164924-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__openrc-0.6
 PGB-ASSET-ID-860030336-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-libs__glibc-2.43-r7__1__68230bff7dc3ac9828d0a77240903bebc52d643d86ede6952639cf15976b52a4.gpkg.tar
 PGB-ASSET-ID-860047361-PATH: binrepo/0/x86_64-pc-linux-gnu__dev-libs__openssl-3.5.10__1__50d5875ee6b873f35ad41f89c9bc4ae5a18d8c279b0c3932836f8620dadb84b7.gpkg.tar
 PGB-ASSET-ID-863659636-PATH: binrepo/0/x86_64-pc-linux-gnu__app-admin__eselect-1.4.32-r1__1__b0cf2fa37e4912b25864ecf605ab569c49b870977d926108f5a3baf50427eb12.gpkg.tar
-PGB-CLEANUP: [{"asset_id":598693431,"release_id":374304579,"tag":"binrepo/0"}]
 PROFILE: default/linux/amd64/23.0
 REPO_REVISIONS: {"gentoo": "bbbadaa49759e6c13d7d9dd3d9f462fc298eeb4c"}
 TIMESTAMP: 1797236855
