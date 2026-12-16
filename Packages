@@ -12,7 +12,7 @@ FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-mul
 GENTOO_MIRRORS: http://distfiles.gentoo.org
 IUSE_IMPLICIT: abi_x86_64 prefix prefix-guest prefix-stack
 KERNEL: linux
-PACKAGES: 225
+PACKAGES: 226
 PGB-ASSET-ID-523545022-PATH: binrepo/0/x86_64-pc-linux-gnu__app-misc__hello-2.12.3__1__dbe1fc338d178abd9e5d7b1bc85b78a1b338ba2203a8824ecd30cebf4113c2d8.gpkg.tar
 PGB-ASSET-ID-535027346-PATH: binrepo/0/x86_64-pc-linux-gnu__app-portage__gemato-20.13__1__be01ff3d229b6e496420fc73d33ed80c12c27ccf14b7432efc7dc5393e6498ad.gpkg.tar
 PGB-ASSET-ID-542250649-PATH: binrepo/0/x86_64-pc-linux-gnu__dev-python__flit-core-3.12.0__12__1c7da87c4fa15c124c457830486dd211dc99b2aafb42195cf279fafee6159ccb.gpkg.tar
@@ -238,9 +238,10 @@ PGB-ASSET-ID-860047361-PATH: binrepo/0/x86_64-pc-linux-gnu__dev-libs__openssl-3.
 PGB-ASSET-ID-863659636-PATH: binrepo/0/x86_64-pc-linux-gnu__app-admin__eselect-1.4.32-r1__1__b0cf2fa37e4912b25864ecf605ab569c49b870977d926108f5a3baf50427eb12.gpkg.tar
 PGB-ASSET-ID-883595532-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-libs__glibc-2.43-r8__1__91de94e53f22d555040f1436d611f2f075d6c8ae5a111a87ed1fa1af89e6595a.gpkg.tar
 PGB-ASSET-ID-887975962-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-libs__pam-1.7.4__1__33c1abd324bf056f6b4f830a0afe27ec3f5514f7443e5b7f479c3b0ab855026b.gpkg.tar
+PGB-ASSET-ID-890505088-PATH: binrepo/0/x86_64-pc-linux-gnu__dev-python__urllib3-2.8.1__1__3a22718dec31c6caec73cd5c06a797f2e0f4fd803b939c70eec1b41fa0a0f586.gpkg.tar
 PROFILE: default/linux/amd64/23.0
-REPO_REVISIONS: {"gentoo": "cb8e9a81efb65f188ecd3363c78b872d031b22a9"}
-TIMESTAMP: 1797383018
+REPO_REVISIONS: {"gentoo": "4b31179b893d04f24893a95922c1fe0323d78254"}
+TIMESTAMP: 1797426099
 URI: https://github.com/KSmanis/sisyphus/releases/download
 USE: abi_x86_64 acl ada_target_gcc_15 amd64 apache2_modules_actions apache2_modules_alias apache2_modules_auth_basic apache2_modules_authn_anon apache2_modules_authn_core apache2_modules_authn_dbm apache2_modules_authn_file apache2_modules_authz_core apache2_modules_authz_dbm apache2_modules_authz_groupfile apache2_modules_authz_host apache2_modules_authz_owner apache2_modules_authz_user apache2_modules_autoindex apache2_modules_cache apache2_modules_cgi apache2_modules_cgid apache2_modules_dav apache2_modules_dav_fs apache2_modules_dav_lock apache2_modules_deflate apache2_modules_dir apache2_modules_env apache2_modules_expires apache2_modules_ext_filter apache2_modules_file_cache apache2_modules_filter apache2_modules_headers apache2_modules_include apache2_modules_info apache2_modules_log_config apache2_modules_logio apache2_modules_mime apache2_modules_mime_magic apache2_modules_negotiation apache2_modules_rewrite apache2_modules_setenvif apache2_modules_socache_shmcb apache2_modules_speling apache2_modules_status apache2_modules_unique_id apache2_modules_unixd apache2_modules_userdir apache2_modules_usertrack apache2_modules_vhost_alias bindist bzip2 calligra_features_karbon calligra_features_sheets calligra_features_words cet collectd_plugins_df collectd_plugins_interface collectd_plugins_irq collectd_plugins_load collectd_plugins_memory collectd_plugins_rrdtool collectd_plugins_swap collectd_plugins_syslog cpu_flags_x86_mmx cpu_flags_x86_mmxext cpu_flags_x86_sse cpu_flags_x86_sse2 crypt elibc_glibc gdbm gpsd_protocols_aivdm gpsd_protocols_ashtech gpsd_protocols_earthmate gpsd_protocols_evermore gpsd_protocols_fv18 gpsd_protocols_garmin gpsd_protocols_garmintxt gpsd_protocols_gpsclock gpsd_protocols_greis gpsd_protocols_isync gpsd_protocols_itrax gpsd_protocols_navcom gpsd_protocols_oncore gpsd_protocols_skytraq gpsd_protocols_superstar2 gpsd_protocols_tnt gpsd_protocols_tripmate gpsd_protocols_tsip guile_single_target_3-0 guile_targets_3-0 iconv input_devices_libinput ipv6 kernel_linux lcd_devices_bayrad lcd_devices_cfontz lcd_devices_glk lcd_devices_hd44780 lcd_devices_lb216 lcd_devices_lcdm001 lcd_devices_mtxorb lcd_devices_text libtirpc llvm_targets_X86 lua_single_target_lua5-1 lua_targets_lua5-1 multilib ncurses nls office_implementation_libreoffice openmp pam pcre php_targets_php8-5 postgres_targets_postgres18 python_single_target_python3_14 python_targets_python3_14 qemu_softmmu_targets_x86_64 readline ruby_targets_ruby33 seccomp ssl test-rust unicode video_cards_amdgpu video_cards_dummy video_cards_fbdev video_cards_intel video_cards_nouveau video_cards_radeon video_cards_radeonsi video_cards_vesa xattr xtables_addons_account xtables_addons_chaos xtables_addons_condition xtables_addons_delude xtables_addons_dhcpmac xtables_addons_fuzzy xtables_addons_geoip xtables_addons_iface xtables_addons_ipmark xtables_addons_ipp2p xtables_addons_ipv4options xtables_addons_length2 xtables_addons_logmark xtables_addons_lscan xtables_addons_pknock xtables_addons_proto xtables_addons_psd xtables_addons_quota2 xtables_addons_sysrq xtables_addons_tarpit zlib
 USE_EXPAND: ABI_MIPS ABI_S390 ABI_X86 ADA_TARGET ALSA_CARDS AMDGPU_TARGETS APACHE2_MODULES APACHE2_MPMS CALLIGRA_FEATURES CAMERAS COLLECTD_PLUGINS CPU_FLAGS_ARM CPU_FLAGS_PPC CPU_FLAGS_X86 CURL_QUIC CURL_SSL ELIBC GPSD_PROTOCOLS GRUB_PLATFORMS GUILE_SINGLE_TARGET GUILE_TARGETS INPUT_DEVICES KERNEL L10N LCD_DEVICES LIBREOFFICE_EXTENSIONS LLVM_SLOT LLVM_TARGETS LUA_SINGLE_TARGET LUA_TARGETS NGINX_MODULES_HTTP NGINX_MODULES_MAIL NGINX_MODULES_STREAM OFFICE_IMPLEMENTATION OPENMPI_FABRICS OPENMPI_OFED_FEATURES OPENMPI_RM PERL_FEATURES PHP_TARGETS POSTGRES_TARGETS PYTHON_SINGLE_TARGET PYTHON_TARGETS QEMU_SOFTMMU_TARGETS QEMU_USER_TARGETS RUBY_TARGETS RUST_SYSROOTS SANE_BACKENDS SELINUX_POLICY_TYPES UWSGI_PLUGINS VIDEO_CARDS VOICEMAIL_STORAGE XTABLES_ADDONS
@@ -3202,6 +3203,29 @@ SHA1: f2305cfeb8adb86c01a166b96bd95026ac5be4c1
 SIZE: 378880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 
+BDEPEND: dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14[ssl(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797426098
+CPV: dev-python/urllib3-2.8.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14[ssl(+)]
+EAPI: 8
+IUSE: brotli http2 test zstd python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: 57b07cfbe54e3b1bf19664e0a2496790
+MTIME: 1797426099
+PATH: binrepo/0/x86_64-pc-linux-gnu__dev-python__urllib3-2.8.1__1__3a22718dec31c6caec73cd5c06a797f2e0f4fd803b939c70eec1b41fa0a0f586.gpkg.tar
+PGB-LOCAL-PATH: dev-python/urllib3/urllib3-2.8.1-1.gpkg.tar
+PGB-RELEASE-ID: 374304579
+RDEPEND: >=dev-python/pysocks-1.5.8[python_targets_python3_14(-)] <dev-python/pysocks-2.0[python_targets_python3_14(-)] dev-lang/python:3.14[ssl(+)]
+REPO: gentoo
+REPO_REVISIONS: {"gentoo": "4b31179b893d04f24893a95922c1fe0323d78254"}
+RESTRICT: test
+SHA1: d7e36678ef9ab80b1f56c67794b47651fb4fa74f
+SIZE: 378880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+
 BDEPEND: >=dev-python/packaging-26.2[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1795893319
@@ -4525,7 +4549,6 @@ PGB-RELEASE-ID: 374304579
 PROVIDES: x86_64: libpam.so.0 libpam_misc.so.0 libpamc.so.0 pam_access.so pam_canonicalize_user.so pam_debug.so pam_deny.so pam_echo.so pam_env.so pam_exec.so pam_faildelay.so pam_faillock.so pam_filter.so pam_ftp.so pam_group.so pam_issue.so pam_keyinit.so pam_lastlog.so pam_limits.so pam_listfile.so pam_localuser.so pam_loginuid.so pam_mail.so pam_mkhomedir.so pam_motd.so pam_namespace.so pam_nologin.so pam_permit.so pam_pwhistory.so pam_rhosts.so pam_rootok.so pam_securetty.so pam_setquota.so pam_shells.so pam_stress.so pam_succeed_if.so pam_time.so pam_timestamp.so pam_umask.so pam_unix.so pam_userdb.so pam_usertype.so pam_warn.so pam_wheel.so pam_xauth.so
 RDEPEND: virtual/libcrypt:0/2=[abi_x86_64(-)] >=virtual/libintl-0-r1[abi_x86_64(-)] sys-libs/gdbm:0/6=[abi_x86_64(-)] acct-group/shadow >=sys-libs/glibc-2.43-r8
 REPO: gentoo
-REPO_REVISIONS: {"gentoo": "cb8e9a81efb65f188ecd3363c78b872d031b22a9"}
 REQUIRES: x86_64: libc.so.6 libcrypt.so.2 libgdbm.so.6
 SHA1: c97a08025fdf1084b646f2b3a7ad6c9060f5efe6
 SIZE: 737280
