@@ -248,7 +248,6 @@ PGB-ASSET-ID-909520915-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__util-linux
 PGB-ASSET-ID-909524728-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__man-db-2.13.3__1__d0770fa33018898e347e49e2d944972b7ba3807d21e059a9d6d6eba92d12a13f.gpkg.tar
 PGB-ASSET-ID-909527176-PATH: binrepo/0/x86_64-pc-linux-gnu__sys-apps__iproute2-7.3.0__1__ef7caaba52d630e82f43d4264848eb553ec571ad05564583f7d7c049ba823db4.gpkg.tar
 PGB-ASSET-ID-918790574-PATH: binrepo/0/x86_64-pc-linux-gnu__net-libs__nghttp2-1.72.0__1__a0b504249b6166c5635b40d2e3ad1854f5940ecbb095fb92acc76e01d1c5ad8f.gpkg.tar
-PGB-CLEANUP: [{"asset_id":648484724,"release_id":374304579,"tag":"binrepo/0"}]
 PROFILE: default/linux/amd64/23.0
 REPO_REVISIONS: {"gentoo": "043cb859a67e3f48fcf14b0b520532f96e3a7fcf"}
 TIMESTAMP: 1797926779
