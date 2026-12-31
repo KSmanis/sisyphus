@@ -31,7 +31,7 @@ repos:
         priority: *read-only
   # Docker
   - repo: https://github.com/hadolint/hadolint
-    rev: d388fb4a81d240029b25d3c36eb8bccba22ddf5f # frozen: v2.18.0
+    rev: 9d75f797d356d495aa12dc0d4d0afc03f418d57b # frozen: v2.20.0
     hooks:
       - id: hadolint-docker
         priority: *read-only
